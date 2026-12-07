@@ -1,6 +1,6 @@
 cask "kokos" do
-  version "0.2.0"
-  sha256 "a2bc9a7d9ef5ec5a5ee73eaee6881c3d11e838214365fa45d77d8c7d6c3754dd"
+  version "0.3.0"
+  sha256 "868180da4eb0058b50453d1878f81445666bd9f47c0ce35c0ea05ada1a757718"
 
   url "https://github.com/askuksov/kokos-app/releases/download/v#{version}/Kokos_#{version}_aarch64.dmg"
   name "Kokos Password Manager"
