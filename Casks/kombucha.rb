@@ -1,6 +1,6 @@
 cask "kombucha" do
-  version "0.4.0"
-  sha256 "43f23e313ca322f2078a2e2edf00a8d7affcb012413ab5749fd549d6502cd979"
+  version "0.5.0"
+  sha256 "bb601c57af3c5da68273838a276b522273e709f0f18e5fb9b7b8731894326e39"
 
   url "https://github.com/askuksov/kombucha/releases/download/v#{version}/Kombucha-#{version}.zip"
   name "Kombucha"
